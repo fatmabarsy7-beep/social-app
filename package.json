@@ -1,0 +1,8 @@
+{
+  "name": "social-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev":"tsx watch src/server.ts", "build":"tsc", "start":"node dist/server.js"},
+  "dependencies": {"bcrypt":"^6.0.0", "cookie-parser":"^1.4.7", "dotenv":"^16.4.7", "express":"^5.1.0", "google-auth-library":"^10.3.0", "jsonwebtoken":"^9.0.2", "mongoose":"^8.19.0", "nodemailer":"^7.0.10"},
+  "devDependencies": {"@types/bcrypt":"^6.0.0", "@types/cookie-parser":"^1.4.9", "@types/express":"^5.0.3", "@types/jsonwebtoken":"^9.0.10", "@types/node":"^24.5.0", "@types/nodemailer":"^6.4.17", "tsx":"^4.20.5", "typescript":"^5.9.2"}
+}

@@ -1,0 +1,11 @@
+import { Router } from "express";
+import postController from "./post.controller.js";
+import { authMiddleware } from "../middleware/auth.middleware.js";
+const router = Router();
+router.use(authMiddleware);
+router.post("/", postController.create);
+router.get("/", postController.getAll);
+router.get("/:id", postController.getOne);
+router.patch("/:id", postController.update);
+router.delete("/:id", postController.delete);
+export default router;

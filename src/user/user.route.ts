@@ -1,0 +1,10 @@
+import {Router} from "express";
+import userController from "./user.controller.js";
+import {authMiddleware} from "../middleware/auth.middleware.js";
+const router=Router();
+router.use(authMiddleware);
+router.get("/search",userController.search);
+router.get("/suggestions",userController.suggestions);
+router.get("/:id",userController.getProfile);
+router.patch("/profile",userController.updateProfile);
+export default router;

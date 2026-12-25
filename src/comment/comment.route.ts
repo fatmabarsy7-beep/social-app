@@ -1,0 +1,11 @@
+import { Router } from "express";
+import commentController from "./comment.controller.js";
+import { authMiddleware } from "../middleware/auth.middleware.js";
+const router = Router();
+router.use(authMiddleware);
+router.post("/posts/:postId", commentController.create);
+router.get("/posts/:postId", commentController.getPostComments);
+router.get("/:id", commentController.getOne);
+router.patch("/:id", commentController.update);
+router.delete("/:id", commentController.delete);
+export default router;
